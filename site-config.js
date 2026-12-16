@@ -1,4 +1,4 @@
-// Sunny Side Studios site config. Leave values empty to keep a section hidden.
+// Wren Studios site config. Leave values empty to keep a section hidden.
 window.SSS_CONFIG = {
   videos: {
     sudoku: ["sudoku_01_under2min.mp4", "sudoku_02_no_ads.mp4", "sudoku_03_final_number.mp4"],
