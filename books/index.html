@@ -9,13 +9,13 @@
     <title>Stories &amp; Puzzles · Wren's Studio and Large-Print Books</title>
     <meta
       name="description"
-      content="Official books from Wren's Studio, Freya Thornvale, and Ixchel Lunavera. Bilingual kids' books and large-print word searches in English and Spanish."
+      content="Official books from Wren's Studio, Freya Thornvale, Ixchel Lunavera, and Eirik Valthorne. Bilingual kids' books, large-print word searches in English and Spanish, and Norse-inspired epic fantasy."
     />
     <meta name="robots" content="index,follow" />
     <meta property="og:title" content="Stories &amp; Puzzles" />
     <meta
       property="og:description"
-      content="Bilingual kids' books from Wren's Studio, and large-print puzzle books for adults and seniors."
+      content="Bilingual kids' books from Wren's Studio, large-print puzzle books for adults and seniors, and Norse-inspired epic fantasy by Eirik Valthorne."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en" />
@@ -116,12 +116,45 @@
               "availability": "https://schema.org/InStock",
               "url": "https://www.amazon.com/dp/B0HW3XMG8N"
             }
+          },
+          {
+            "@type": "Book",
+            "name": "Gods Under Skin: Volume I: The Thirsting Rune",
+            "inLanguage": "en",
+            "bookFormat": "https://schema.org/EBook",
+            "genre": "Norse-inspired epic fantasy",
+            "author": { "@type": "Person", "name": "Eirik Valthorne" },
+            "audience": {
+              "@type": "PeopleAudience",
+              "audienceType": "Growing teenagers and adults"
+            },
+            "offers": {
+              "@type": "Offer",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.amazon.com/dp/B0HV9PRXNH"
+            }
           }
         ]
       }
     </script>
     <script type="module" crossorigin src="/books/assets/main-B39gXprL.js"></script>
     <link rel="stylesheet" crossorigin href="/books/assets/main-BpjRWzZ9.css">
+    <style>
+      /* Shelf 03: epic fantasy (Gods Under Skin) */
+      :root { --rune: #1d2536; --rune-deep: #141a27; --paper-fantasy: #f2efe9; }
+      .door-fantasy { background: radial-gradient(circle at 100% 0%, #6fae8f40, transparent 48%), var(--rune); }
+      .shelf-fantasy .shelf-banner { background: radial-gradient(ellipse at 100% 0%, #6fae8f33, transparent 50%), var(--rune); }
+      .shelf-fantasy .shelf-body { background: radial-gradient(900px 380px at 100% 0%, #1d25360f, transparent 46%), var(--paper-fantasy); }
+      .book-fantasy .eyebrow, .imprint-eirik { color: var(--rune); }
+      .book-fantasy .book-sub { color: #4a3f2c; }
+      .book-fantasy .button, .book-fantasy .button:visited { background: var(--rune); border-color: var(--rune); }
+      @media (hover: hover) and (pointer: fine) {
+        .book-fantasy .button:hover, .book-fantasy .button:visited:hover { background: var(--rune-deep); border-color: var(--rune-deep); }
+      }
+      @media (width >= 1000px) { .doors { grid-template-columns: repeat(3, 1fr); } }
+      @media (width >= 700px) and (width < 1000px) { .door-fantasy { grid-column: 1 / -1; } }
+      @media (width < 720px) { .nav ul { grid-template-columns: repeat(3, 1fr); } }
+    </style>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -159,6 +192,7 @@
           <ul>
             <li><a class="nav-link" href="#kids">Kids' Books</a></li>
             <li><a class="nav-link" href="#puzzles">Puzzle Books</a></li>
+            <li><a class="nav-link" href="#fantasy">Fantasy</a></li>
           </ul>
         </nav>
       </div>
@@ -167,10 +201,11 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="wrap">
           <p class="eyebrow">Welcome in</p>
-          <h1 id="hero-title">A shop with two shelves.</h1>
+          <h1 id="hero-title">A shop with three shelves.</h1>
           <p class="lede">
             Little readers have Wren's Studio: bilingual picture books and coloring pages in English and Spanish.
             Large-print puzzles for adults and seniors stand on their own shelf, each under its own name.
+            Epic fantasy has a third shelf, for growing teenagers and adults.
           </p>
           <p class="lede lede-es" lang="es">Libros bilingües para peques, y pasatiempos en letra grande.</p>
           <div class="rule" aria-hidden="true"></div>
@@ -190,6 +225,16 @@
               <span class="door-kicker">Adults &amp; seniors</span>
               <span class="door-title">Puzzle Books</span>
               <span class="door-text"><span>Large print</span><span lang="es">Letra grande</span></span>
+              <span class="door-go">
+                Browse the shelf
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow" /></svg>
+              </span>
+            </a>
+            <a class="door door-fantasy" href="#fantasy">
+              <span class="door-index" aria-hidden="true">03</span>
+              <span class="door-kicker">Teens &amp; adults</span>
+              <span class="door-title">Epic Fantasy</span>
+              <span class="door-text"><span>Eirik Valthorne</span><span>Norse-inspired</span></span>
               <span class="door-go">
                 Browse the shelf
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow" /></svg>
@@ -510,6 +555,72 @@
           </div>
         </div>
       </section>
+
+      <section class="shelf shelf-fantasy" id="fantasy" aria-labelledby="fantasy-title">
+        <div class="shelf-banner">
+          <div class="wrap banner-inner">
+            <p class="watermark" aria-hidden="true">Rune</p>
+            <p class="eyebrow eyebrow-light">Shelf 03</p>
+            <h2 id="fantasy-title">Epic fantasy</h2>
+            <p class="banner-lede">
+              Norse-inspired epic fantasy for growing teenagers and adults, by Eirik Valthorne.
+            </p>
+          </div>
+        </div>
+        <div class="shelf-body">
+          <div class="wrap">
+            <div class="catalog">
+              <article class="book book-fantasy" id="gods-under-skin">
+                <figure class="book-figure">
+                  <picture>
+                    <source
+                      type="image/webp"
+                      srcset="/books/assets/gods-under-skin-720.webp 720w, /books/assets/gods-under-skin.webp 970w"
+                      sizes="(min-width: 840px) 560px, calc(100vw - 2.5rem)"
+                    />
+                    <img
+                      src="/books/assets/gods-under-skin.png"
+                      width="970"
+                      height="600"
+                      alt="Cover of Gods Under Skin, Volume I: The Thirsting Rune by Eirik Valthorne, showing a young man holding a rune-scaled egg on a stormy northern coast beneath the northern lights."
+                      decoding="async"
+                      loading="lazy"
+                    />
+                  </picture>
+                </figure>
+                <div class="book-copy">
+                  <p class="eyebrow">Epic fantasy</p>
+                  <h3 class="book-title" lang="en">Gods Under Skin</h3>
+                  <p class="book-sub" lang="en">Volume I: The Thirsting Rune</p>
+                  <p class="byline">By <span class="imprint imprint-eirik">Eirik Valthorne</span></p>
+                  <p>
+                    A Norse-inspired epic fantasy for growing teenagers and adults. After an autumn storm,
+                    Ragnvald, a fisherwoman's son, finds a rune-scaled egg, and a serpent-dragon of living ink
+                    sinks into his skin as a coiling tattoo.
+                  </p>
+                  <ul class="specs">
+                    <li>Kindle eBook</li>
+                    <li>Teens &amp; adults</li>
+                    <li>Illustrated maps &amp; portraits</li>
+                  </ul>
+                  <div class="offer">
+                    <a
+                      class="button"
+                      href="https://www.amazon.com/dp/B0HV9PRXNH"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Buy Gods Under Skin, Volume I: The Thirsting Rune by Eirik Valthorne on Amazon (opens in a new tab)"
+                    >
+                      Buy on Amazon
+                      <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow" /></svg>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
@@ -519,12 +630,14 @@
             <p><strong>Wren's Studio</strong> · kids' books</p>
             <p><strong>Freya Thornvale</strong> · English puzzles</p>
             <p><strong>Ixchel Lunavera</strong> · Spanish puzzles</p>
+            <p><strong>Eirik Valthorne</strong> · epic fantasy</p>
           </div>
         </div>
         <nav class="footer-nav" aria-label="Footer">
           <ul>
             <li><a href="#kids">Kids' Books</a></li>
             <li><a href="#puzzles">Puzzle Books</a></li>
+            <li><a href="#fantasy">Fantasy</a></li>
             <li>
               <a href="https://www.etsy.com/shop/WrensStudioKids" target="_blank" rel="noopener noreferrer">
                 Wren's Studio on Etsy
