@@ -1,0 +1,28 @@
+/* Shared extras for the split book pages. Base look stays in main-BpjRWzZ9.css. */
+:root { --rune: #1d2536; --rune-deep: #141a27; --paper-fantasy: #f2efe9; }
+.door-fantasy { background: radial-gradient(circle at 100% 0%, #6fae8f40, transparent 48%), var(--rune); }
+.shelf-fantasy .shelf-banner { background: radial-gradient(ellipse at 100% 0%, #6fae8f33, transparent 50%), var(--rune); }
+.shelf-fantasy .shelf-body { background: radial-gradient(900px 380px at 100% 0%, #1d25360f, transparent 46%), var(--paper-fantasy); }
+.book-fantasy .eyebrow, .imprint-eirik { color: var(--rune); }
+.book-fantasy .book-sub { color: #4a3f2c; }
+.book-fantasy { align-items: start; }
+.book-fantasy .button, .book-fantasy .button:visited { background: var(--rune); border-color: var(--rune); }
+.brand-pip .brand-mark rect:first-child { fill: #1d4630; }
+.page-pip .site-header { background: #f7f4ecf0; }
+.page-puzzles .site-header { background: #f4f0eaf0; }
+.page-fantasy .site-header { background: #f2efe9f0; }
+.page-fantasy { background: var(--paper-fantasy); }
+.offer-row { display: flex; flex-wrap: wrap; gap: .7rem; width: 100%; }
+.store-list { display: grid; gap: .55rem; width: 100%; max-width: 28rem; }
+.store-list .button, .store-list .button:visited { max-width: none; width: 100%; }
+.price-stack { display: grid; gap: .35rem; }
+.age-flag { display: inline-flex; align-items: center; min-height: 2rem; padding: .15rem .75rem; border: 1.5px solid var(--gold-bright); border-radius: 999px; color: var(--gold-bright); letter-spacing: .08em; text-transform: uppercase; font-size: .95rem; font-weight: 700; }
+.index-note { max-width: 36rem; margin-top: 1rem; color: var(--ink-soft); }
+@media (hover: hover) and (pointer: fine) {
+  .book-fantasy .button:hover, .book-fantasy .button:visited:hover { background: var(--rune-deep); border-color: var(--rune-deep); }
+}
+@media (width >= 1000px) { .doors { grid-template-columns: repeat(3, 1fr); } }
+@media (width >= 700px) and (width < 1000px) { .door-fantasy { grid-column: 1 / -1; } }
+@media (width >= 840px) {
+  .offer-row .button, .offer-row .button:visited { width: auto; }
+}
