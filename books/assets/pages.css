@@ -17,6 +17,101 @@
 .store-list .button, .store-list .button:visited { max-width: none; width: 100%; }
 .price-stack { display: grid; gap: .35rem; }
 .age-flag { display: inline-flex; align-items: center; min-height: 2rem; padding: .15rem .75rem; border: 1.5px solid var(--gold-bright); border-radius: 999px; color: var(--gold-bright); letter-spacing: .08em; text-transform: uppercase; font-size: .95rem; font-weight: 700; }
+.age-flag-ink { border-color: var(--rune); color: var(--rune); margin: .7rem 0 0; }
+.soon-note { margin-top: 2rem; color: var(--ink-soft); font-weight: 700; }
+.home-hero { position: relative; isolation: isolate; padding: 1.6rem 0 2.2rem; color: var(--cream); background: #10151f url(/books/assets/gus-storm-stone.webp) center/cover no-repeat; }
+.home-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0b1018b8, #0b1018e0); z-index: 0; }
+.home-hero .wrap { position: relative; z-index: 1; }
+.home-hero .eyebrow, .home-hero .lede, .home-hero .book-sub { color: var(--cream); }
+.home-hero .age-flag { border-color: var(--gold-bright); color: var(--gold-bright); }
+.shelf-fantasy .shelf-banner { position: relative; isolation: isolate; background: #10151f url(/books/assets/gus-storm-stone.webp) center/cover no-repeat; }
+.shelf-fantasy .shelf-banner::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0b1018b3, #0b1018d9); }
+.shelf-fantasy .shelf-banner .wrap { position: relative; z-index: 1; }
+.art-strip { display: grid; gap: .8rem; margin: 0 0 2rem; }
+.art-strip img { width: 100%; height: auto; display: block; border-radius: 1rem; }
+.pip-hero-art { margin: 0 0 2rem; display: flex; justify-content: center; }
+.pip-hero-art img { width: min(100%, 28rem); height: auto; display: block; border-radius: 1rem; }
+.home-section, .art-banner, .pip-hero-art, .plate-section { scroll-margin-top: 8.5rem; }
+.art-banner { position: relative; isolation: isolate; overflow: hidden; min-height: 22rem; padding: 2.6rem 0 2.4rem; display: grid; align-items: center; }
+.art-banner-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.art-banner .banner-inner, .art-banner .wrap { position: relative; z-index: 1; max-width: 42%; margin-right: auto; margin-left: max(1.25rem, calc((100% - 72rem) / 2)); }
+.art-banner-pip { color: var(--cream); }
+.art-banner-pip::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #071428d9 0%, #07142899 38%, transparent 62%); }
+.art-banner-puzzles, .art-banner-games { color: var(--ink); }
+.art-banner-puzzles::before, .art-banner-games::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #f7f1e8f7 0%, #f7f1e8d9 46%, transparent 70%); }
+.art-banner-puzzles .banner-lede, .art-banner-games .banner-lede, .art-banner-puzzles .banner-lede-es { color: #3d3428; }
+.art-banner h1 { letter-spacing: -.03em; margin-top: .4rem; font-size: clamp(2.1rem, 5vw, 3.6rem); font-weight: 560; line-height: .98; max-width: 12em; }
+.home-banner { position: relative; isolation: isolate; overflow: hidden; min-height: 18rem; border-radius: 1.25rem; box-shadow: var(--shadow); }
+.home-banner .art-banner-img { border-radius: 0; }
+.home-banner-copy { position: relative; z-index: 1; max-width: 44%; padding: 1.3rem 1.1rem 1.4rem; }
+.home-banner-copy h2 { letter-spacing: -.03em; margin-top: .3rem; font-size: clamp(1.7rem, 5vw, 2.5rem); font-weight: 560; line-height: 1.05; }
+.home-banner-copy p { margin-top: .55rem; }
+.home-banner-copy .button, .home-banner-copy .button:visited { margin-top: 1rem; min-width: 0; width: auto; max-width: 100%; }
+.home-banner-kids { color: var(--cream); }
+.home-banner-kids::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #071428d9 0%, #07142899 40%, transparent 64%); }
+.home-banner-kids .eyebrow, .home-banner-kids p { color: var(--cream); }
+.home-banner-kids .button, .home-banner-kids .button:visited { background: var(--frog); border-color: var(--frog); }
+.home-banner-puzzles, .home-banner-games { color: var(--ink); }
+.home-banner-puzzles::before, .home-banner-games::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #f7f1e8f7 0%, #f7f1e8d9 48%, transparent 72%); }
+.home-banner-puzzles .button, .home-banner-puzzles .button:visited { background: var(--navy); border-color: var(--navy); }
+.home-banner-games .button, .home-banner-games .button:visited { background: var(--ink); border-color: var(--ink); }
+@media (width < 700px) {
+  .art-banner-img { object-position: right center; }
+  .art-banner { min-height: 24rem; }
+  .art-banner .banner-inner, .art-banner .wrap, .home-banner-copy { max-width: 50%; }
+  .home-banner { min-height: 20rem; }
+  .art-banner-pip::before, .home-banner-kids::before { background: linear-gradient(90deg, #071428f2 0%, #071428d4 46%, #07142866 60%, transparent 74%); }
+  .art-banner-puzzles::before, .art-banner-games::before, .home-banner-puzzles::before, .home-banner-games::before { background: linear-gradient(90deg, #f7f1e8fa 0%, #f7f1e8e6 52%, #f7f1e88a 66%, transparent 80%); }
+}
+.book-figure img.art-square, .book-figure img.art-page { aspect-ratio: auto; object-fit: contain; background: #fffaf4; }
+.plate-section { margin-top: 2.4rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+.plate-section h2 { letter-spacing: -.03em; margin-top: .35rem; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 560; }
+.cast-grid, .tattoo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-top: 1rem; }
+.plate { margin: 0; }
+.plate-open { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.plate img { width: 100%; height: auto; display: block; border-radius: .8rem; }
+.plate figcaption { margin-top: .45rem; font-weight: 700; line-height: 1.3; }
+.lightbox { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 1rem; background: #0b1018e6; }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: min(92vw, 720px); max-height: 86vh; width: auto; height: auto; border-radius: .6rem; }
+.lightbox-close { position: absolute; top: .8rem; right: .8rem; min-height: 2.6rem; padding: .4rem .9rem; border: 0; border-radius: 999px; background: var(--cream); color: var(--ink); font-weight: 700; cursor: pointer; }
+@media (width >= 840px) {
+  .cast-grid { grid-template-columns: 1fr 1fr 1fr; }
+  .tattoo-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (width >= 700px) { .art-strip { grid-template-columns: 1fr 1fr; } }
+.home-hero h1 { letter-spacing: -.035em; margin-top: .55rem; font-size: clamp(2.4rem, 8vw, 4.4rem); font-weight: 560; line-height: .98; }
+.home-hero-grid { display: grid; gap: 1.3rem; }
+.home-hero-cover { margin: 0; background: #141a27; border-radius: 1.2rem; padding: .55rem; }
+.home-hero-cover img { width: 100%; height: auto; display: block; border-radius: .8rem; }
+.home-hero-button, .home-hero-button:visited { margin-top: 1.2rem; background: var(--cream); color: var(--rune); border-color: var(--cream); }
+.home-section { padding: 1.4rem 0; }
+.home-card { display: grid; gap: 1rem; background: var(--raised); border: 1px solid #241c1614; border-radius: 1.25rem; padding: 1rem; box-shadow: var(--shadow); }
+.home-card img { width: 100%; height: auto; border-radius: .9rem; display: block; }
+.home-card h2 { letter-spacing: -.03em; margin-top: .3rem; font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 560; line-height: 1.05; }
+.home-card p { margin-top: .55rem; }
+.home-card .button { margin-top: 1rem; }
+.home-card-kids .button, .home-card-kids .button:visited { background: var(--frog); border-color: var(--frog); }
+.home-card-puzzles .button, .home-card-puzzles .button:visited { background: var(--navy); border-color: var(--navy); }
+.page-home .nav ul, .page-games .nav ul, .page-translations .nav ul { grid-template-columns: 1fr 1fr; }
+.page-translations { background: #f6f4ef; }
+.page-translations .hero h1 { letter-spacing: -.03em; max-width: 14em; }
+.page-translations .lede + .lede { margin-top: .55rem; }
+.home-card-translations .button, .home-card-translations .button:visited { background: var(--ink); border-color: var(--ink); }
+@media (width >= 720px) {
+  .page-home .nav ul, .page-games .nav ul, .page-translations .nav ul { display: flex; }
+}
+@media (width >= 840px) {
+  .home-hero { padding: 3rem 0 3.4rem; }
+  .home-hero-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 2.4rem; }
+  .home-card { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: 1.6rem; padding: 1.2rem; }
+  .home-card-translations { grid-template-columns: 1fr; }
+  .home-banner { min-height: 22rem; }
+  .home-banner-copy { padding: 2rem 1.6rem; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-hero-button:hover, .home-hero-button:visited:hover { background: #fff; border-color: #fff; color: var(--rune-deep); }
+}
 .index-note { max-width: 36rem; margin-top: 1rem; color: var(--ink-soft); }
 @media (hover: hover) and (pointer: fine) {
   .book-fantasy .button:hover, .book-fantasy .button:visited:hover { background: var(--rune-deep); border-color: var(--rune-deep); }

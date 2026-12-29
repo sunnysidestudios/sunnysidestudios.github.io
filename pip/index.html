@@ -95,7 +95,7 @@
     </svg>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="/pip/" aria-label="Wren's Studio, home">
+        <a class="brand" href="/pip/" aria-label="Kids, home">
           <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
             <rect width="32" height="32" rx="8" fill="#1d4630" />
             <rect x="8.2" y="7.2" width="15.6" height="17.6" rx="1.4" fill="#f4efe6" />
@@ -109,9 +109,9 @@
               d="M13.3 12.5h7M13.3 15h7M13.3 17.5h4.4"
             />
           </svg>
-          <span class="brand-name">Wren's Studio</span>
+          <span class="brand-name">Kids</span>
         </a>
-        <nav class="nav" aria-label="Wren's Studio">
+        <nav class="nav" aria-label="Kids">
           <ul>
             <li><a class="nav-link" href="#tap-the-porch-light">Tap the Porch Light!</a></li>
             <li><a class="nav-link" href="#color-with-pip">Color with Pip!</a></li>
@@ -121,9 +121,16 @@
     </header>
     <main id="main">
       <section class="shelf shelf-kids" aria-labelledby="pip-title">
-        <div class="shelf-banner">
+        <div class="shelf-banner art-banner art-banner-pip">
+          <img
+            class="art-banner-img"
+            src="/books/assets/pip-banner.webp"
+            width="1600"
+            height="900"
+            alt="Pip the tree frog and a girl waving from a nighttime porch."
+            decoding="async"
+          />
           <div class="wrap banner-inner">
-            <p class="watermark" aria-hidden="true">Pip</p>
             <p class="eyebrow eyebrow-light">Wren's Studio</p>
             <h1 id="pip-title">Pip the tree frog</h1>
             <p class="banner-lede">
@@ -134,23 +141,21 @@
         </div>
         <div class="shelf-body">
           <div class="wrap">
+            <figure class="pip-hero-art">
+              <img src="/books/assets/pip-leap.webp" width="949" height="963" alt="Pip the frog leaping on a nighttime porch beside a light switch." loading="lazy" decoding="async" />
+            </figure>
             <div class="catalog">
               <article class="book book-kids" id="tap-the-porch-light">
                 <figure class="book-figure">
-                  <picture>
-                    <source
-                      type="image/webp"
-                      srcset="/books/assets/tap-the-porch-light-720.webp 720w, /books/assets/tap-the-porch-light.webp 970w"
-                      sizes="(min-width: 840px) 560px, calc(100vw - 2.5rem)"
-                    />
-                    <img
-                      src="/books/assets/tap-the-porch-light.png"
-                      width="970"
-                      height="600"
-                      alt="Cover and sample pages for Tap the Porch Light, with Pip the tree frog and a child on a nighttime porch, a story page, and a bilingual words-to-learn card."
-                      decoding="async"
-                    />
-                  </picture>
+                  <img
+                    class="art-square"
+                    src="/books/assets/pip-porch-light-cover.webp"
+                    width="1275"
+                    height="1275"
+                    alt="Cover of Tap the Porch Light, with Pip the tree frog and a child on a nighttime porch."
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </figure>
                 <div class="book-copy">
                   <p class="eyebrow">Bedtime story</p>
@@ -205,21 +210,15 @@
 
               <article class="book book-kids" id="color-with-pip">
                 <figure class="book-figure">
-                  <picture>
-                    <source
-                      type="image/webp"
-                      srcset="/books/assets/color-with-pip-720.webp 720w, /books/assets/color-with-pip.webp 970w"
-                      sizes="(min-width: 840px) 560px, calc(100vw - 2.5rem)"
-                    />
-                    <img
-                      src="/books/assets/color-with-pip.png"
-                      width="970"
-                      height="600"
-                      alt="Cover and sample pages for Color with Pip, showing Pip and a child coloring together beside thick-line frog drawings."
-                      decoding="async"
-                      loading="lazy"
-                    />
-                  </picture>
+                  <img
+                    class="art-page"
+                    src="/books/assets/pip-coloring-page.webp"
+                    width="680"
+                    height="880"
+                    alt="A black-and-white Color with Pip coloring page of Abuela knitting a scarf with Pip."
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </figure>
                 <div class="book-copy">
                   <p class="eyebrow">Coloring book</p>
