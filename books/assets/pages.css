@@ -95,6 +95,7 @@
 .home-card-puzzles .button, .home-card-puzzles .button:visited { background: var(--navy); border-color: var(--navy); }
 .page-home .nav ul, .page-games .nav ul, .page-translations .nav ul { grid-template-columns: 1fr 1fr; }
 .legal a, .legal a:visited { color: var(--gold-bright); }
+.associate-note { flex-basis: 100%; margin: .35rem 0 0; color: var(--cream-soft); font-size: .95rem; }
 .page-games, .page-translations { min-height: 100vh; display: flex; flex-direction: column; }
 .page-games main, .page-translations main { flex: 1; }
 .page-translations { background: #f6f4ef; }
