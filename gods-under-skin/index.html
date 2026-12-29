@@ -58,8 +58,8 @@
     </header>
     <main id="main">
       <section class="gus-hero" aria-labelledby="series-title">
-        <!-- Interim hero: the wyrm's eye (prologue s20 frame). Swap in the wide ring wyrm painting by replacing /books/assets/gus-series-wyrm-hero.webp. -->
-        <img class="gus-hero-bg" src="/books/assets/gus-series-wyrm-hero.webp" width="1920" height="1080" alt="" decoding="async" fetchpriority="high" />
+        <!-- Hero: the Ring-Wyrm coiled around the Gapmaw (/books/assets/gus-series-wyrm-hero.webp, 2560x1080). -->
+        <img class="gus-hero-bg" src="/books/assets/gus-series-wyrm-hero.webp" width="2560" height="1080" alt="" decoding="async" fetchpriority="high" />
         <div class="wrap gus-hero-inner">
           <div class="gus-hero-copy">
             <p class="eyebrow eyebrow-light">Eirik Valthorne</p>
@@ -137,11 +137,21 @@
         <div class="wrap">
           <p class="eyebrow">Maps &amp; characters</p>
           <h2 id="world-title">The world and its people</h2>
-          <div class="gus-mosaic">
-              <figure class="gus-tile gus-tile-map">
-                <img src="/books/assets/gus-series-map-world.webp" width="900" height="1391" alt="Map of Hringmarr, the world of Gods Under Skin" loading="lazy" decoding="async" />
-                <figcaption>The world of Hringmarr</figcaption>
+          <div class="gus-maps">
+              <figure class="gus-map">
+                <button class="plate-open gus-map-open" type="button" data-full="/books/assets/gus-series-map-world-full.webp" data-alt="Map of Hringmarr, the world of Gods Under Skin" aria-label="Enlarge: Map of Hringmarr, the world of Gods Under Skin">
+                  <img src="/books/assets/gus-series-map-world.webp" width="900" height="1391" alt="Map of Hringmarr, the world of Gods Under Skin" loading="lazy" decoding="async" />
+                </button>
+                <figcaption>The world of Hringmarr <span class="gus-map-hint">Tap to enlarge</span></figcaption>
               </figure>
+              <figure class="gus-map">
+                <button class="plate-open gus-map-open" type="button" data-full="/books/assets/gus-series-map-nordvald-full.webp" data-alt="Map of Nordvald and the Whalebone Coast" aria-label="Enlarge: Map of Nordvald and the Whalebone Coast">
+                  <img src="/books/assets/gus-series-map-nordvald.webp" width="900" height="1391" alt="Map of Nordvald and the Whalebone Coast" loading="lazy" decoding="async" />
+                </button>
+                <figcaption>Nordvald &amp; the Whalebone Coast <span class="gus-map-hint">Tap to enlarge</span></figcaption>
+              </figure>
+          </div>
+          <div class="gus-mosaic">
               <figure class="gus-tile">
                 <img src="/books/assets/gus-cast-ingrid.webp" width="700" height="933" alt="Ingrid Arnasdóttir" loading="lazy" decoding="async" />
                 <figcaption>Ingrid Arnasdóttir</figcaption>
@@ -165,10 +175,6 @@
               <figure class="gus-tile">
                 <img src="/books/assets/gus-series-cast-bellows.webp" width="700" height="933" alt="Bellows" loading="lazy" decoding="async" />
                 <figcaption>Bellows</figcaption>
-              </figure>
-              <figure class="gus-tile gus-tile-map">
-                <img src="/books/assets/gus-series-map-nordvald.webp" width="900" height="1391" alt="Map of Nordvald and the Whalebone Coast" loading="lazy" decoding="async" />
-                <figcaption>Nordvald &amp; the Whalebone Coast</figcaption>
               </figure>
               <figure class="gus-tile">
                 <img src="/books/assets/gus-cast-hallgerd.webp" width="700" height="933" alt="Hallgerd Ring-Giver" loading="lazy" decoding="async" />
@@ -243,6 +249,10 @@
         </div>
       </section>
     </main>
+    <div class="lightbox gus-lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close image">Close</button>
+      <img id="lightbox-image" alt="" />
+    </div>
     <footer class="site-footer gus-footer">
       <div class="wrap footer-grid">
         <div>
@@ -264,5 +274,39 @@
         <p class="legal">© 2026 MOA Ramos Inc.</p>
       </div>
     </footer>
+    <script>
+      (function () {
+        var box = document.getElementById("lightbox");
+        var img = document.getElementById("lightbox-image");
+        var closeBtn = box.querySelector(".lightbox-close");
+        var opener = null;
+        function open(src, alt, btn) {
+          opener = btn;
+          img.src = src;
+          img.alt = alt || "";
+          box.hidden = false;
+          document.body.style.overflow = "hidden";
+          closeBtn.focus();
+        }
+        function close() {
+          box.hidden = true;
+          img.removeAttribute("src");
+          document.body.style.overflow = "";
+          if (opener) opener.focus();
+        }
+        document.querySelectorAll(".plate-open").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            open(btn.getAttribute("data-full"), btn.getAttribute("data-alt"), btn);
+          });
+        });
+        closeBtn.addEventListener("click", close);
+        box.addEventListener("click", function (e) {
+          if (e.target === box || e.target === img) close();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !box.hidden) close();
+        });
+      })();
+    </script>
   </body>
 </html>
