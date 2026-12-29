@@ -94,6 +94,9 @@
 .home-card-kids .button, .home-card-kids .button:visited { background: var(--frog); border-color: var(--frog); }
 .home-card-puzzles .button, .home-card-puzzles .button:visited { background: var(--navy); border-color: var(--navy); }
 .page-home .nav ul, .page-games .nav ul, .page-translations .nav ul { grid-template-columns: 1fr 1fr; }
+.legal a, .legal a:visited { color: var(--gold-bright); }
+.page-games, .page-translations { min-height: 100vh; display: flex; flex-direction: column; }
+.page-games main, .page-translations main { flex: 1; }
 .page-translations { background: #f6f4ef; }
 .page-translations .hero h1 { letter-spacing: -.03em; max-width: 14em; }
 .page-translations .lede + .lede { margin-top: .55rem; }
